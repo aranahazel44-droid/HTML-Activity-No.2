@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMCC-CCIS Week 2025 – Campus Event</title>
+
+    <link rel="icon" href="images/event-icon.png" />
+
+    <style>
+      /* CSS Reset & Basic Styling */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background-color: #f4f4f9;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      /* Semantic Layout Styling */
+      header {
+        background-color: #003366;
+        color: #ffffff;
+        padding: 2rem 1rem;
+        text-align: center;
+      }
+
+      nav {
+        background-color: #004080;
+        padding: 10px;
+        text-align: center;
+      }
+
+      nav a {
+        color: #ffffff;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+      }
+
+      main {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 1200px;
+        margin: 20px auto;
+        padding: 0 15px;
+      }
+
+      .main-content {
+        flex: 3;
+        margin-right: 20px;
+      }
+
+      aside {
+        flex: 1;
+        background-color: #e6e6e6;
+        padding: 15px;
+        border-radius: 5px;
+        height: fit-content;
+      }
+
+      footer {
+        background-color: #333333;
+        color: #ffffff;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+      }
+
+      /* 2. CSS Classes for Divs and Articles */
+      .panel {
+        background: #ffffff;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      .card {
+        border-left: 5px solid #004080;
+        padding: 10px 15px;
+        margin-bottom: 15px;
+        background-color: #f9f9f9;
+      }
+
+      /* Image Styling */
+      .responsive-img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 10px 0;
+        border-radius: 5px;
+      }
+
+      /* Responsive Iframe Container */
+      .iframe-container {
+        position: relative;
+        padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+        height: 0;
+        overflow: hidden;
+        margin-top: 15px;
+        border-radius: 5px;
+      }
+
+      .iframe-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      /* Button Styling */
+      .btn {
+        background-color: #ff9900;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        font-size: 16px;
+        border-radius: 5px;
+        margin: 10px 0;
+      }
+
+      .btn:hover {
+        background-color: #cc7a00;
+      }
+
+      .hidden {
+        display: none;
+      }
+
+      /* Code Block Styling */
+      pre {
+        background: #2d2d2d;
+        color: #f8f8f2;
+        padding: 15px;
+        border-radius: 5px;
+        overflow-x: auto;
+        margin: 10px 0;
+      }
+
+      kbd {
+        background-color: #eee;
+        border: 1px solid #b4b4b4;
+        border-radius: 3px;
+        box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+        color: #333;
+        font-size: 0.85em;
+        padding: 2px 4px;
+      }
+
+      samp {
+        color: #006600;
+        font-weight: bold;
+      }
+
+      /* 6. Responsive Layout (Media Query) */
+      @media (max-width: 600px) {
+        .card {
+          font-size: 14px;
+        }
+        nav a {
+          display: block;
+          margin-bottom: 8px;
+        }
+        main {
+          flex-direction: column;
+        }
+        .main-content {
+          margin-right: 0;
+        }
+        aside {
+          margin-top: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header id="hero">
+      <h1>SMCC-CCIS Week 2025 🎉</h1>
+      <p>Innovating the Future of Tech 💻</p>
+    </header>
+
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#tech-demo">Tech Demo</a>
+      <a href="#registration">Registration</a>
+    </nav>
+
+    <main>
+      <div class="main-content">
+        <section id="overview" class="panel">
+          <h2>Event Overview &#9733;</h2>
+          <article class="card">
+            <h3>About the Event</h3>
+            <p>
+              Join us for the highly anticipated SMCC-CCIS Week 2025! Expect
+              coding challenges, tech seminars, and networking opportunities for
+              all IT and Computer Science students. 🎓
+            </p>
+            <img
+              src="images/ccis-poster.jpg"
+              alt="CCIS Event Poster"
+              class="responsive-img"
+            />
+          </article>
+
+          <article class="card">
+            <h3>Highlights</h3>
+            <ul>
+              <li>Hackathon &#10003;</li>
+              <li>AI &amp; Machine Learning Seminar</li>
+              <li>E-Sports Tournament 🏆</li>
+            </ul>
+          </article>
+
+          <div class="iframe-container">
+            <iframe
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="Event Promo Video"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+
+        <section id="tech-demo" class="panel">
+          <h2>7. Tech Demo: CLI Registration</h2>
+          <p>Use the terminal to quickly reserve your slot!</p>
+
+          <pre><code>npm install -g smcc-event-cli
+smcc register --student-id 12345</code></pre>
+
+          <p>
+            Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to exit the terminal
+            application.
+          </p>
+          <p>
+            Expected terminal response:
+            <samp>Registration Successful! Ticket sent to email.</samp>
+          </p>
+        </section>
+
+        <section id="registration" class="panel">
+          <h2>Registration &amp; Syntax</h2>
+
+          <div class="card">
+            <h3>Registration URL Example</h3>
+            <p>
+              <code
+                >https://myschool.edu/events/register?event=IT%20Week%202025&amp;section=A</code
+              >
+            </p>
+            <p>
+              <em>Explanation:</em> The <code>%20</code> in the URL stands for
+              spaces (URL encoding).
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>HTML vs XHTML Example</h3>
+            <p><strong>HTML style:</strong></p>
+            <pre><code>&lt;br&gt;
+&lt;img src="pic.jpg"&gt;</code></pre>
+
+            <p><strong>XHTML style:</strong></p>
+            <pre><code>&lt;br /&gt;
+&lt;img src="pic.jpg" alt="pic" /&gt;</code></pre>
+            <p>
+              <em
+                >In XHTML, tags must be properly closed and attributes must be
+                quoted.</em
+              >
+            </p>
+          </div>
+        </section>
+
+        <button id="toggleBtn" class="btn" onclick="toggleFAQ()">
+          Toggle FAQ
+        </button>
+
+        <section id="faq" class="panel hidden">
+          <h2>Frequently Asked Questions</h2>
+          <article class="card">
+            <p><strong>Q: Is there an entrance fee?</strong></p>
+            <p>
+              A: No, the event is entirely free for currently enrolled CCIS
+              students.
+            </p>
+          </article>
+          <article class="card">
+            <p><strong>Q: What should I bring?</strong></p>
+            <p>
+              A: Just bring your student ID and a laptop if you are joining the
+              hackathon.
+            </p>
+          </article>
+        </section>
+      </div>
+
+      <aside>
+        <h3>Reminders &amp; Info</h3>
+        <p>Don't forget to wear your department shirt on the first day! 👕</p>
+        <p><strong>Contact:</strong> admin@smcc-ccis.edu</p>
+        <p><strong>Price:</strong> 0.00 &euro;</p>
+        <p>Made with &hearts; by CCIS Council</p>
+      </aside>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 SMCC-CCIS Week. All Rights Reserved.</p>
+      <p>Visit us in room 404 &rarr; Main Campus</p>
+    </footer>
+
+    <script>
+      function toggleFAQ() {
+        // Using document.getElementById and classList.toggle as requested
+        const faqSection = document.getElementById("faq");
+        faqSection.classList.toggle("hidden");
+      }
+    </script>
+  </body>
+</html>
